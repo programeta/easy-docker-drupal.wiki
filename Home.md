@@ -4,7 +4,7 @@ Here you can find (at the moment) basic information to configure it and launch f
 
 Which contains this project:
 
-*     Containers
-*     Main configuration
-*     Extended configuration
+* Containers
+* Main configuration
+* Extended configuration
 
